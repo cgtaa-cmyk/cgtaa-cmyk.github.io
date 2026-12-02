@@ -9,11 +9,11 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Your Name / Site Title"
+title                    : "Guanting Chen"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "personal description"
-url                      : "https://cgtaa-cmyk.github.io/"
+name                     : &name "Guanting Chen"
+description              : &description "Research on controllable long-form generation and graph-based retrieval."
+url                      : "https://cgtaa-cmyk.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "cgtaa-cmyk/cgtaa-cmyk.github.io"
 
@@ -23,11 +23,10 @@ repository               : "cgtaa-cmyk/cgtaa-cmyk.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "ChenGuanTing"
-  E-main           : "cgt@bupt.edu.cn"
+  name             : "Guanting Chen"
   pronouns         : # example: "she/her"  
   bio              : ""
-  location         : "BeiJing"
+  location         : "Beijing"
   employer         : "Beijing University of Posts and Telecommunications"
   uri              : "https://cgtaa-cmyk.github.io/"
   email            : "cgt@bupt.edu.cn" 
@@ -35,11 +34,11 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  googlescholar    :
   impactstory      : # URL
-  orcid            : "http://orcid.org/yourorcidurl"
+  orcid            :
   semantic         : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           :
   researchgate     : # URL
   scopus           : # URL
 
@@ -47,12 +46,12 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "cgtaa-cmyk"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          :
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username

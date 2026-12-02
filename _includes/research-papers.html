@@ -1,0 +1,14 @@
+<div class="paper-list">
+  {% assign papers = site.publications | sort: 'sort_order' %}
+  {% for paper in papers %}
+  <article class="paper">
+    <div class="paper-meta"><span class="venue">{{ paper.venue }}</span><span class="topic">{{ paper.topic }}</span></div>
+    <div class="paper-body">
+      <h3><a href="{{ paper.paperurl }}">{{ paper.title | escape }}</a></h3>
+      <p class="authors">{% for author in paper.authors %}{% if author == "Guanting Chen" %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+      <p class="summary">{{ paper.summary }}</p>
+      <div class="resources"><a href="{{ paper.paperurl }}" aria-label="Read the {{ paper.short_name }} paper">Read paper</a><a href="{{ paper.codeurl }}" aria-label="Browse {{ paper.short_name }} code">Code</a></div>
+    </div>
+  </article>
+  {% endfor %}
+</div>

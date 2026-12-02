@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="site-header"><div class="shell header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}"><span class="monogram" aria-hidden="true">gc</span>Guanting Chen</a>
+    <nav aria-label="Main navigation">
+      <a href="{{ '/publications/' | relative_url }}">Publications</a>
+      <a href="{{ '/#background' | relative_url }}">Background</a>
+      <a href="mailto:cgt@bupt.edu.cn">Email</a>
+    </nav>
+  </div></header>
+  <main class="shell" id="main-content">{{ content }}</main>
+  <footer class="shell site-footer"><span>Guanting Chen <span lang="zh-Hans">陈冠廷</span></span><a href="https://github.com/cgtaa-cmyk">GitHub</a></footer>
+</body>
+</html>
