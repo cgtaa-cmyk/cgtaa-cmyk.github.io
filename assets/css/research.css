@@ -26,7 +26,7 @@ nav a, .brand { color: var(--ink); text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 .brand { gap: .75rem; font-weight: 600; }
 .monogram { display: grid; place-items: center; width: 2.3rem; height: 2.3rem; border-radius: .3rem; background: #1c4050; color: white; font: italic 1.55rem/1 var(--serif); }
-.hero { display: grid; grid-template-columns: 1.32fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: center; padding: clamp(3rem, 6vw, 6rem) 0; }
+.hero { max-width: 51rem; padding: clamp(3rem, 5vw, 4.5rem) 0; }
 .affiliation, .dates, .topic { color: var(--muted); font-size: .9rem; }
 .affiliation { font-weight: 600; margin: 0 0 1.1rem; }
 .affiliation span { margin-inline: .55rem; color: #82999d; }
@@ -36,13 +36,9 @@ h1 { font-size: clamp(3.1rem, 5.8vw, 5.4rem); letter-spacing: -.052em; line-heig
 .chinese-name { display: block; font: 400 1.18rem/1.6 'Microsoft YaHei', sans-serif; color: var(--muted); letter-spacing: .2em; margin-top: .55rem; }
 .lead { margin-top: 1.5rem; font-size: clamp(1.4rem, 2.05vw, 1.82rem); line-height: 1.32; letter-spacing: -.018em; }
 .bio,.background p { color: var(--muted); }
-.bio { margin-top: .9rem; max-width: 39rem; }
+.bio { margin-top: .9rem; max-width: 46rem; }
 .contact,.resources { gap: 1.35rem; flex-wrap: wrap; }
 .contact { margin-top: 1.25rem; }
-.hero-figure { overflow: hidden; border: 1px solid #c4d5d6; border-radius: .55rem; background: #eef5f3; }
-.hero-figure img { width: 100%; height: auto; display: block; }
-.hero-figure figcaption { padding: .85rem 1.15rem 1.1rem; color: #3d5b60; font-size: .89rem; }
-figcaption span { display: block; font-weight: 650; color: #254451; }
 .section-block { border-top: 2px solid #334d58; padding-block: 2rem 3rem; }
 .section-block h2 { font-size: clamp(2.25rem,4vw,3.4rem); line-height: 1.16; letter-spacing: -.04em; margin-bottom: 1.6rem; }
 .paper { border-top: 1px solid var(--rule); display: grid; grid-template-columns: minmax(11rem, 22%) 1fr; gap: 2rem; padding: 1.8rem 0; }
@@ -68,8 +64,6 @@ figcaption span { display: block; font-weight: 650; color: #254451; }
 .archive { border: 0; padding-top: 4rem; min-height: 65vh; }
 .archive h1 { margin-bottom: 2.5rem; }
 @media (max-width: 760px) {
-  .hero { grid-template-columns: 1fr; gap: 2rem; }
-  .hero-figure { width: 100%; max-width: 28rem; }
   .paper { grid-template-columns: 1fr; gap: .65rem; }
   .paper-meta { flex-direction: row; align-items: baseline; flex-wrap: wrap; gap: .4rem 1rem; }
   .background-grid { grid-template-columns: 1fr; gap: 2rem; }
